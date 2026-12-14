@@ -1,0 +1,7 @@
+# Changelog
+
+## Unreleased
+
+- Course setup: day folders renamed to two-digit numbers, added `COURSE_TEMPLATE.md`, new root README with VS Code setup steps and a progress table.
+- Day 01 rewritten as a short cheat sheet following `COURSE_TEMPLATE.md`: `README.md` (lesson, watch out, tasks, quiz) and commented `solution.js`; every `// Output:` comment checked against real Node output.
+- Added a "Writing style" section to `COURSE_TEMPLATE.md` and `tools/verify.js`, which checks that a day's `// Output:` comments match real output.

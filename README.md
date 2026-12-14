@@ -57,7 +57,7 @@ You do this setup once, in VS Code:
 | 20 | LocalStorage and SessionStorage | Intermediate | ⬜ | [Day 20](./Day_20_LocalStorage_and_SessionStorage/) |
 | 21 | LeetCode Easy | Advanced | ⬜ | [Day 21](./Day_21_LeetCode_Easy/) |
 | 22 | LeetCode Medium | Advanced | ⬜ | [Day 22](./Day_22_LeetCode_Medium/) |
-| 23 | LeetCode Hard | Advanced | ⬜ | [Day 23](./Day_23_LeetCode_Hard/) |
+| 23 | LeetCode Hard | Advanced (optional) | ⬜ | [Day 23](./Day_23_LeetCode_Hard/) |
 | 24 | Project 1: Weather App | Project | ⬜ | [Day 24](./Day_24_Project_1_Weather_App/) |
 | 25 | Project 2: Movie Search App | Project | ⬜ | [Day 25](./Day_25_Project_2_Movie_Search_App/) |
 | 26 | Project 3: Chat Application | Project | ⬜ | [Day 26](./Day_26_Project_3_Chat_Application/) |

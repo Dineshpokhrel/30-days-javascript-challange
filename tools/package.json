@@ -1,0 +1,11 @@
+{
+  "name": "course-tools",
+  "private": true,
+  "description": "Checks that each day of the course runs and prints what it says it does",
+  "scripts": {
+    "verify": "node verify.js"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  }
+}

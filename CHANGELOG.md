@@ -6,3 +6,4 @@
 - Day 01 rewritten as a short cheat sheet following `COURSE_TEMPLATE.md`: `README.md` (lesson, watch out, tasks, quiz) and commented `solution.js`; every `// Output:` comment checked against real Node output.
 - Added a "Writing style" section to `COURSE_TEMPLATE.md` and `tools/verify.js`, which checks that a day's `// Output:` comments match real output.
 - Day 02 rewritten: operators explained simply, with tasks and a quiz; checker grew page checks for browser days (`tools/checks`, jsdom).
+- Day 03 rewritten: `if`/`else`, `switch` and truthy/falsy values made simple, with tasks and a quiz.

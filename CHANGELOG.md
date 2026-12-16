@@ -8,3 +8,4 @@
 - Day 02 rewritten: operators explained simply, with tasks and a quiz; checker grew page checks for browser days (`tools/checks`, jsdom).
 - Day 03 rewritten: `if`/`else`, `switch` and truthy/falsy values made simple, with tasks and a quiz.
 - Day 04 rewritten: `for`, `while`, `do...while`, nested loops, `break` and `continue` made simple.
+- Day 05 rewritten: function declarations, expressions, arrows, defaults, `return` and higher-order functions made simple.

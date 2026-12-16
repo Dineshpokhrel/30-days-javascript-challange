@@ -9,3 +9,4 @@
 - Day 03 rewritten: `if`/`else`, `switch` and truthy/falsy values made simple, with tasks and a quiz.
 - Day 04 rewritten: `for`, `while`, `do...while`, nested loops, `break` and `continue` made simple.
 - Day 05 rewritten: function declarations, expressions, arrows, defaults, `return` and higher-order functions made simple.
+- Day 06 rewritten: making arrays, adding and removing items, looping, `map`, `filter` and `reduce` made simple.

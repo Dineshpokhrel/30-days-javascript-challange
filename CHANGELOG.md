@@ -12,3 +12,4 @@
 - Day 06 rewritten: making arrays, adding and removing items, looping, `map`, `filter` and `reduce` made simple.
 - Day 07 rewritten: objects, methods and `this`, nested objects and looping over keys made simple.
 - Day 08 rewritten: template literals, destructuring, spread and rest, and object shorthands made simple.
+- Day 09 rewritten: finding, changing, creating and removing page elements, with page checks in `tools/checks`.

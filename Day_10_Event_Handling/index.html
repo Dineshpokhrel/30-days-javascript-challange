@@ -1,72 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Day 10: Event Handling</title>
+  <meta charset="UTF-8">
+  <title>Day 10: Event Handling</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 20px auto; }
+    section { border-bottom: 1px solid #ddd; padding: 10px 0; }
+    .card { border: 2px solid gray; padding: 10px; }
+    .done { text-decoration: line-through; color: gray; }
+    #photo { width: 200px; }
+    #menu li, #notes div, #todo li { cursor: pointer; }
+    #playground { border: 2px dashed gray; padding: 10px; margin-top: 30px; }
+  </style>
 </head>
 <body>
-    <button id="changeTextButton">Change Text</button>
-    <p id="textParagraph">Original Text</p>
+  <h1>Event Handling</h1>
 
-    <img id="toggleImage" src="../public/image/js2.png" alt="Image to Toggle" />
+  <section>
+    <button id="greet-button">Say hello</button>
+    <p id="greet-message">Nobody has said hello yet.</p>
+    <img id="photo" src="../public/image/js2.png" alt="A JavaScript logo">
+    <p>Double-click the picture to fade it in and out.</p>
+  </section>
 
-    <div id="hoverElement">Hover over me</div>
+  <section>
+    <div id="hover-card" class="card">Hover over this card</div>
+    <p><input id="search" placeholder="Type something..."></p>
+    <p id="typed">You haven't typed anything yet.</p>
+  </section>
 
-    <label for="inputField">Input Field:</label>
-    <input id="inputField" type="text" placeholder="Type something..." />
-    <p id="inputValueParagraph"></p>
-
-    <form id="myForm">
-        <label for="username">Username:</label>
-        <input id="username" type="text" name="username" placeholder="Username" />
-        <button type="submit">Submit</button>
+  <section>
+    <form id="signup">
+      <input id="signup-name" placeholder="Your name">
+      <input id="signup-email" placeholder="Your email">
+      <button>Sign up</button>
     </form>
-
-    <label for="mySelect">Select an option:</label>
-    <select id="mySelect">
-        <option value="Option 1">Option 1</option>
-        <option value="Option 2">Option 2</option>
-        <option value="Option 3">Option 3</option>
+    <select id="flavor">
+      <option value="vanilla">Vanilla</option>
+      <option value="chocolate">Chocolate</option>
+      <option value="strawberry">Strawberry</option>
     </select>
-    <p id="selectedValueParagraph"></p>
+    <p id="flavor-choice">Pick a flavor.</p>
+  </section>
 
-    <ul id="myList">
-        <li>List Item 1</li>
-        <li>List Item 2</li>
+  <section>
+    <ul id="menu">
+      <li>Pancakes</li>
+      <li>Waffles</li>
+      <li>Toast</li>
     </ul>
+    <button id="add-note">Add a note</button>
+    <div id="notes"></div>
+  </section>
 
-    <div id="parentElement">
-        <div class="childElement">Child 1</div>
-        <div class="childElement">Child 2</div>
-    </div>
+  <section>
+    <button id="count-button">Click me</button>
+    <p id="count-message">Clicked 0 times</p>
+    <div id="lucky-box" class="card">Lucky box</div>
+    <p><input id="chat" placeholder="Say something..."></p>
+    <p id="chat-preview">Typed so far: (nothing)</p>
+  </section>
 
-    <button id="clickButton">Click Me</button>
-    <p id="clickParagraph">Original Text</p>
-
-    <div id="mouseElement">Hover over me</div>
-
-    <label for="keyInput">Key Input:</label>
-    <input id="keyInput" type="text" placeholder="Type here..." />
-    <p id="keyOutput"></p>
-
-    <form id="form">
-        <label for="name">Name:</label>
-        <input id="name" type="text" name="name" placeholder="Name" />
-        
-        <label for="dropdown">Select an option:</label>
-        <select id="dropdown">
-            <option value="Option A">Option A</option>
-            <option value="Option B">Option B</option>
-        </select>
-        <button type="submit">Submit</button>
+  <section>
+    <form id="order">
+      <select id="drink">
+        <option value="tea">Tea</option>
+        <option value="coffee">Coffee</option>
+        <option value="juice">Juice</option>
+      </select>
+      <button>Order</button>
     </form>
-    <p id="dropdownOutput"></p>
+    <p id="drink-choice">Drink: tea</p>
+    <p id="order-status">No order yet.</p>
+  </section>
 
-    <div id="parent">
-        <div class="child">Existing Child</div>
-    </div>
+  <section>
+    <button id="add-todo">Add a to-do</button>
+    <ul id="todo"></ul>
+  </section>
 
-    <script src="../Day_10_Event_Handling/Script.js"></script>
+  <!-- The Lesson examples in README.md use this box. solution.js leaves it alone. -->
+  <section id="playground">
+    <button id="demo-button">Click me</button>
+    <p id="demo-message">Nothing has happened yet.</p>
+    <form id="demo-form">
+      <input id="demo-input" placeholder="Type, then press Enter">
+      <select id="demo-size">
+        <option value="small">Small</option>
+        <option value="large">Large</option>
+      </select>
+    </form>
+    <ul id="demo-list">
+      <li>Apples</li>
+      <li>Bananas</li>
+    </ul>
+  </section>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
 </body>
 </html>

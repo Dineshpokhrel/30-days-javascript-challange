@@ -11,3 +11,4 @@
 - Day 05 rewritten: function declarations, expressions, arrows, defaults, `return` and higher-order functions made simple.
 - Day 06 rewritten: making arrays, adding and removing items, looping, `map`, `filter` and `reduce` made simple.
 - Day 07 rewritten: objects, methods and `this`, nested objects and looping over keys made simple.
+- Day 08 rewritten: template literals, destructuring, spread and rest, and object shorthands made simple.

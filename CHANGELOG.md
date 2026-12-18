@@ -14,3 +14,4 @@
 - Day 08 rewritten: template literals, destructuring, spread and rest, and object shorthands made simple.
 - Day 09 rewritten: finding, changing, creating and removing page elements, with page checks in `tools/checks`.
 - Day 10 rewritten: clicks, keys, forms and event delegation made simple, with page checks.
+- Day 11 rewritten: `setTimeout`, promises, `async`/`await`, `fetch`, `Promise.all` and `Promise.race` made simple.

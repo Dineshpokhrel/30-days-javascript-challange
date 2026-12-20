@@ -19,3 +19,4 @@
 - Day 13 rewritten: `export` and `import` made simple with small `.mjs` files; the old webpack setup is gone.
 - Day 14 rewritten: classes, `extends` and `super`, static members, getters, setters and private fields made simple.
 - Day 15 rewritten: scope, closures, private data, ID makers and caching made simple.
+- Day 16 rewritten: base cases and recursion on numbers, lists, strings and trees made simple.

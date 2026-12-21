@@ -21,3 +21,4 @@
 - Day 15 rewritten: scope, closures, private data, ID makers and caching made simple.
 - Day 16 rewritten: base cases and recursion on numbers, lists, strings and trees made simple.
 - Day 17 rewritten: stacks, queues, linked lists, trees and graphs made simple.
+- Day 18 rewritten: sorting, searching, string and array puzzles, and dynamic programming made simple.

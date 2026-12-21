@@ -22,3 +22,4 @@
 - Day 16 rewritten: base cases and recursion on numbers, lists, strings and trees made simple.
 - Day 17 rewritten: stacks, queues, linked lists, trees and graphs made simple.
 - Day 18 rewritten: sorting, searching, string and array puzzles, and dynamic programming made simple.
+- Day 19 rewritten: regex patterns, `test` and `match`, groups, and checking passwords and URLs made simple.

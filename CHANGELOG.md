@@ -23,3 +23,4 @@
 - Day 17 rewritten: stacks, queues, linked lists, trees and graphs made simple.
 - Day 18 rewritten: sorting, searching, string and array puzzles, and dynamic programming made simple.
 - Day 19 rewritten: regex patterns, `test` and `match`, groups, and checking passwords and URLs made simple.
+- Day 20 rewritten: `localStorage`, `sessionStorage` and saving objects as JSON made simple, with a demo page and page checks.

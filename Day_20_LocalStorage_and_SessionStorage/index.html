@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 20: LocalStorage and SessionStorage</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 20px auto; }
+    body.dark { background: #222; color: #eee; }
+    section { border-bottom: 1px solid #ddd; padding: 10px 0; }
+    textarea { width: 100%; height: 60px; }
+    #playground { border: 2px dashed gray; padding: 10px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <h1>LocalStorage and SessionStorage</h1>
+  <p>Fill things in, then reload the page (F5) to see what's remembered.</p>
+
+  <section>
+    <h2>Saved in localStorage</h2>
+    <form id="local-form">
+      <input id="local-name" placeholder="Your name">
+      <input id="local-email" placeholder="Your email">
+      <button>Save</button>
+    </form>
+    <p id="local-saved">Nothing saved yet.</p>
+  </section>
+
+  <section>
+    <h2>Saved in sessionStorage</h2>
+    <form id="session-form">
+      <input id="session-name" placeholder="Your name">
+      <input id="session-email" placeholder="Your email">
+      <button>Save</button>
+    </form>
+    <p id="session-saved">Nothing saved yet.</p>
+  </section>
+
+  <section>
+    <button id="theme-button">Switch to dark</button>
+    <button id="forget-theme">Forget my theme</button>
+  </section>
+
+  <section>
+    <textarea id="draft" placeholder="Write a message. It's kept while this tab stays open."></textarea>
+    <button id="send-draft">Send</button>
+  </section>
+
+  <section>
+    <p id="visits">Counting visits...</p>
+  </section>
+
+  <section>
+    <button id="clear-all">Clear everything</button>
+    <p id="clear-status"></p>
+  </section>
+
+  <!-- The Lesson examples in README.md use this box. solution.js leaves it alone. -->
+  <section id="playground">
+    <input id="demo-name" placeholder="Type your name">
+  </section>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

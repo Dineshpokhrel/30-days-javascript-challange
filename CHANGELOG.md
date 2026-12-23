@@ -24,3 +24,4 @@
 - Day 18 rewritten: sorting, searching, string and array puzzles, and dynamic programming made simple.
 - Day 19 rewritten: regex patterns, `test` and `match`, groups, and checking passwords and URLs made simple.
 - Day 20 rewritten: `localStorage`, `sessionStorage` and saving objects as JSON made simple, with a demo page and page checks.
+- Day 21 rewritten: a simple plan for easy coding puzzles, testing edge cases and remembering what you've seen.

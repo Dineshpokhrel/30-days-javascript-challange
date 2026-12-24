@@ -25,3 +25,4 @@
 - Day 19 rewritten: regex patterns, `test` and `match`, groups, and checking passwords and URLs made simple.
 - Day 20 rewritten: `localStorage`, `sessionStorage` and saving objects as JSON made simple, with a demo page and page checks.
 - Day 21 rewritten: a simple plan for easy coding puzzles, testing edge cases and remembering what you've seen.
+- Day 22 rewritten: two pointers, sliding windows, grouping by a key and adding with a carry made simple.

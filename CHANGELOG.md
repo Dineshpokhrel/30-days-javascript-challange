@@ -26,3 +26,4 @@
 - Day 20 rewritten: `localStorage`, `sessionStorage` and saving objects as JSON made simple, with a demo page and page checks.
 - Day 21 rewritten: a simple plan for easy coding puzzles, testing edge cases and remembering what you've seen.
 - Day 22 rewritten: two pointers, sliding windows, grouping by a key and adding with a carry made simple.
+- Day 23 rewritten as an optional stretch day: slow-then-fast answers, backtracking and divide and conquer, with a new `solution.js`.

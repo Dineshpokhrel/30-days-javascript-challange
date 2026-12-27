@@ -27,3 +27,4 @@
 - Day 21 rewritten: a simple plan for easy coding puzzles, testing edge cases and remembering what you've seen.
 - Day 22 rewritten: two pointers, sliding windows, grouping by a key and adding with a carry made simple.
 - Day 23 rewritten as an optional stretch day: slow-then-fast answers, backtracking and divide and conquer, with a new `solution.js`.
+- Day 24 built: a weather app with today's weather and a 5-day forecast for any city, step by step, with page checks.

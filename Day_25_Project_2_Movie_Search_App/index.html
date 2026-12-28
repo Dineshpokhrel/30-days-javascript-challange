@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 25: Movie Search App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Show Finder</h1>
+
+    <form id="search-form" class="search">
+      <input id="search-input" placeholder="Search for a show, like Doctor Who" autocomplete="off">
+      <button>Search</button>
+    </form>
+
+    <p id="message" class="message">Search for a TV show to get started.</p>
+
+    <ul id="results" class="grid"></ul>
+
+    <section id="details" class="details hidden">
+      <button id="back-button" class="back">← Back to results</button>
+      <div class="details-body">
+        <img id="details-poster" class="details-poster" alt="">
+        <div>
+          <h2 id="details-title"></h2>
+          <p id="details-facts" class="facts"></p>
+          <p id="details-genres" class="genres"></p>
+          <p id="details-summary"></p>
+          <p id="details-cast" class="cast"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

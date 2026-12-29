@@ -1,0 +1,160 @@
+/* Step 1: the look of the page */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: linear-gradient(160deg, #ccfbf1, #e0e7ff);
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #c7d2fe;
+  border-radius: 20px;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  color: white;
+  background: #4f46e5;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button.small {
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #6b7280;
+}
+
+.join {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px;
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 48px);
+  overflow: hidden;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.chat-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-header span {
+  flex: 1;
+}
+
+/* The message list scrolls on its own, so the header and the input stay put */
+.messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.empty {
+  margin: auto;
+  color: #9ca3af;
+}
+
+.message {
+  align-self: flex-start;
+  max-width: 75%;
+  padding: 8px 12px;
+  background: #f3f4f6;
+  border-radius: 16px 16px 16px 4px;
+}
+
+/* Task 10: your own messages sit on the right, in a different colour */
+.message.mine {
+  align-self: flex-end;
+  color: white;
+  background: #4f46e5;
+  border-radius: 16px 16px 4px 16px;
+}
+
+.message .name {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.message .time {
+  margin-left: 6px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.message .text {
+  margin: 2px 0 0;
+}
+
+.message-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.message-form input {
+  flex: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Step 6: a little movement */
+.message {
+  animation: pop-in 0.25s ease-out;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+button {
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+button:active {
+  transform: scale(0.95);
+}

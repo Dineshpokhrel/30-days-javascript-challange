@@ -29,3 +29,4 @@
 - Day 23 rewritten as an optional stretch day: slow-then-fast answers, backtracking and divide and conquer, with a new `solution.js`.
 - Day 24 built: a weather app with today's weather and a 5-day forecast for any city, step by step, with page checks.
 - Day 25 built: a movie search app with results, movie details, and page checks.
+- Day 26 built: a chat app with a step-by-step lesson and page checks.

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 26: Chat Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <!-- Screen 1: pick a name -->
+    <form id="join-form" class="join">
+      <h1>💬 Chat</h1>
+      <p>Pick a name to join the chat.</p>
+      <input id="name-input" placeholder="Your name" maxlength="20" autocomplete="off">
+      <button>Join chat</button>
+    </form>
+
+    <!-- Screen 2: the chat itself -->
+    <section id="chat" class="chat hidden">
+      <header class="chat-header">
+        <span>Chatting as <strong id="current-name"></strong></span>
+        <button id="change-name" class="small">Change name</button>
+        <button id="clear-chat" class="small">Clear chat</button>
+      </header>
+
+      <ul id="messages" class="messages"></ul>
+
+      <form id="message-form" class="message-form">
+        <input id="message-input" placeholder="Type a message and press Enter" autocomplete="off">
+        <button>Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

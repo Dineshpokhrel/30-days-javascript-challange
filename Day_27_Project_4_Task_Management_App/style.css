@@ -1,0 +1,191 @@
+/* Step 1: the look of the page */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  color: #1e293b;
+  background: #f1f5f9;
+}
+
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input,
+textarea,
+select {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 14px;
+  font: inherit;
+  color: white;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.secondary {
+  color: #1e293b;
+  background: #e2e8f0;
+}
+
+/* Task 2: the form for new tasks */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.form-row button {
+  margin-left: auto;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0 8px;
+}
+
+.filter {
+  color: #475569;
+  background: transparent;
+}
+
+.filter.active {
+  color: white;
+  background: #475569;
+}
+
+/* Task 6: the task list */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  background: white;
+  border-left: 4px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.task input {
+  margin-top: 4px;
+}
+
+.task-body {
+  flex: 1;
+}
+
+.task h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.task p {
+  margin: 4px 0 0;
+  color: #64748b;
+}
+
+.task button {
+  padding: 4px 10px;
+  font-size: 14px;
+}
+
+.task .delete {
+  background: #dc2626;
+}
+
+/* A coloured badge for each priority */
+.badge {
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: capitalize; /* "high" shows as "High" */
+  border-radius: 10px;
+}
+
+.due {
+  margin-left: 8px;
+}
+
+.badge.low {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.badge.medium {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.badge.high {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+/* Done tasks fade out and get crossed off */
+.task.done {
+  opacity: 0.6;
+}
+
+.task.done h3 {
+  text-decoration: line-through;
+}
+
+/* Overdue tasks stand out in red */
+.task.overdue {
+  background: #fef2f2;
+  border-left-color: #dc2626;
+}
+
+.task.overdue .due {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.tasks-left {
+  color: #64748b;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}

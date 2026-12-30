@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 27: Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>✅ My Tasks</h1>
+
+    <!-- The same form adds new tasks and saves edited ones -->
+    <form id="task-form" class="task-form">
+      <input id="title-input" placeholder="What needs doing?" maxlength="60" autocomplete="off">
+      <textarea id="description-input" placeholder="Details (optional)" rows="2"></textarea>
+      <div class="form-row">
+        <label>Due <input id="due-input" type="date"></label>
+        <label>Priority
+          <select id="priority-input">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </label>
+        <button id="save-button">Add task</button>
+        <button id="cancel-button" type="button" class="secondary hidden">Cancel</button>
+      </div>
+    </form>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button id="show-all" class="filter active">All</button>
+        <button id="show-active" class="filter">Active</button>
+        <button id="show-done" class="filter">Done</button>
+      </div>
+      <label>Sort by
+        <select id="sort-select">
+          <option value="added">Order added</option>
+          <option value="due">Due date</option>
+          <option value="priority">Priority</option>
+        </select>
+      </label>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="tasks-left" class="tasks-left"></p>
+  </main>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

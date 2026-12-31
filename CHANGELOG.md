@@ -31,3 +31,4 @@
 - Day 25 built: a movie search app with results, movie details, and page checks.
 - Day 26 built: a chat app with a step-by-step lesson and page checks.
 - Day 27 built: a task management app with a step-by-step lesson and page checks.
+- Day 28 built: an e-commerce website with a step-by-step lesson and page checks.

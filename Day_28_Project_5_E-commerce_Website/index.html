@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 28: Little Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1>🛍️ Little Shop</h1>
+    <a href="#cart" class="cart-link">🛒 Cart <span id="cart-count" class="badge">0</span></a>
+  </header>
+
+  <main class="layout">
+    <!-- The shop: search, filter and the product grid -->
+    <section class="shop">
+      <div class="controls">
+        <input id="search-input" placeholder="Search products..." autocomplete="off">
+        <select id="category-select">
+          <option value="all">All categories</option>
+          <option value="Home">Home</option>
+          <option value="Clothes">Clothes</option>
+          <option value="Stationery">Stationery</option>
+        </select>
+      </div>
+      <ul id="product-grid" class="grid"></ul>
+    </section>
+
+    <!-- The cart, with the checkout form under it -->
+    <aside id="cart" class="cart">
+      <h2>Your cart</h2>
+      <ul id="cart-list" class="cart-list"></ul>
+      <p class="cart-total">Total: <strong id="cart-total">$0.00</strong></p>
+      <button id="checkout-button" class="hidden">Checkout</button>
+
+      <form id="checkout-form" class="checkout hidden">
+        <h3>Checkout</h3>
+        <input id="name-input" placeholder="Your name" autocomplete="name">
+        <input id="email-input" placeholder="Email" autocomplete="email">
+        <textarea id="address-input" placeholder="Delivery address" rows="2"></textarea>
+        <p class="note">No card needed: this is a pretend shop, so nothing is really paid.</p>
+        <p id="form-error" class="error"></p>
+        <button>Place order</button>
+      </form>
+
+      <section id="thank-you" class="thank-you hidden">
+        <h3>Thank you for your order! 🎉</h3>
+        <p id="thank-you-text"></p>
+        <ul id="order-lines"></ul>
+        <button id="keep-shopping" class="secondary">Keep shopping</button>
+      </section>
+    </aside>
+  </main>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

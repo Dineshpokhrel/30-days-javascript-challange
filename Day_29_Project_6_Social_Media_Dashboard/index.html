@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 29: Hive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1>🐝 Hive</h1>
+    <div id="user-box" class="user-box hidden">
+      <span>Hi, <strong id="current-user"></strong></span>
+      <button id="logout-button" class="secondary">Log out</button>
+    </div>
+  </header>
+
+  <main class="app">
+    <!-- Screen 1: log in with just a username -->
+    <form id="login-form" class="card login">
+      <h2>Welcome to Hive</h2>
+      <p>Pick a username to join in.</p>
+      <input id="username-input" placeholder="Username" maxlength="20" autocomplete="off">
+      <p class="note">No password: there's no server to check one, so this login is just pretend.</p>
+      <button>Log in</button>
+    </form>
+
+    <!-- Screen 2: the dashboard -->
+    <section id="dashboard" class="hidden">
+      <div class="stats">
+        <div class="stat"><strong id="stat-posts">0</strong><span>Your posts</span></div>
+        <div class="stat"><strong id="stat-likes">0</strong><span>Likes received</span></div>
+        <div class="stat"><strong id="stat-comments">0</strong><span>Comments received</span></div>
+      </div>
+
+      <form id="post-form" class="card post-form">
+        <textarea id="post-input" placeholder="What's on your mind?" maxlength="280" rows="3"></textarea>
+        <div class="post-form-row">
+          <span id="char-count" class="char-count">0 / 280</span>
+          <button>Post</button>
+        </div>
+      </form>
+
+      <ul id="feed" class="feed"></ul>
+    </section>
+  </main>
+
+  <!-- At the end of the body, so every element above already exists when the script runs -->
+  <script src="solution.js"></script>
+</body>
+</html>

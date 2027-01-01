@@ -1,0 +1,286 @@
+/* Step 1: the look of the page */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #fef9c3;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #facc15;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.user-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+input,
+textarea {
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 16px;
+  font: inherit;
+  color: white;
+  background: #1f2937;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.secondary {
+  color: #1f2937;
+  background: white;
+}
+
+.card {
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Task 3: the login form */
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.login h2,
+.login p {
+  margin: 0;
+}
+
+.note {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* The stats bar: three boxes side by side */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+}
+
+.stat strong {
+  font-size: 26px;
+}
+
+.stat span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Task 5: the new post form */
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.post-form textarea {
+  resize: vertical;
+}
+
+.post-form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.char-count {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Only 20 characters left */
+.char-count.almost {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* Task 8: the feed */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post {
+  padding: 16px;
+  background: white;
+  border-left: 4px solid transparent;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Task 11: your own posts get a yellow edge */
+.post.mine {
+  background: #fffbeb;
+  border-left-color: #facc15;
+}
+
+.post-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* A round picture with the first letter of the name */
+.avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+}
+
+.who {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.time {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.post .text {
+  margin: 12px 0;
+  white-space: pre-wrap; /* keeps the line breaks people type */
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.like {
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+.like.liked {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.delete {
+  padding: 4px 10px;
+  font-size: 13px;
+  color: #dc2626;
+  background: transparent;
+}
+
+.comments {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comments li {
+  margin-top: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+.comments strong {
+  margin-right: 6px;
+}
+
+.comment-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.comment-form input {
+  flex: 1;
+}
+
+.empty {
+  padding: 24px;
+  color: #6b7280;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Step 6: a bit of life */
+.post {
+  transition: transform 0.2s;
+}
+
+.post:hover {
+  transform: translateY(-2px);
+}
+
+.like {
+  transition: transform 0.15s, background 0.15s;
+}
+
+.like:active {
+  transform: scale(1.2);
+}
+
+/* Only a brand new post slides in, not the whole feed every time it's drawn */
+.post.new {
+  animation: slide-in 0.4s ease-out;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
